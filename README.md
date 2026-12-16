@@ -31,3 +31,9 @@ Most of my code lives in **private company repositories**. Here I share experime
 ---
 
 📫 [denys.piven.my@gmail.com](mailto:denys.piven.my@gmail.com) · [LinkedIn](https://www.linkedin.com/in/DenysPiven) · English & Ukrainian
+
+---
+
+### My side projects
+
+Sites, games, tools and proofs I build for fun, all on one page: **[denyspiven.github.io/Side-Projects](https://denyspiven.github.io/Side-Projects/)**
