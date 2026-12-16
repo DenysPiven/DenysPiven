@@ -30,7 +30,7 @@ Most of my code lives in **private company repositories**. Here I share experime
 
 ---
 
-📫 [denys.piven.my@gmail.com](mailto:denys.piven.my@gmail.com) · [LinkedIn](https://www.linkedin.com/in/DenysPiven) · English & Ukrainian
+📫 [denys.piven.my@gmail.com](mailto:denys.piven.my@gmail.com) · [LinkedIn](https://www.linkedin.com/in/DenysPiven) · [Contacts](https://denyspiven.github.io/Contacts/) · English & Ukrainian
 
 ---
 
